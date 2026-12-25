@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Shared Site Configuration, Navigation, Footer & Theme Preview Switcher
-   Edit SITE_CONFIG below to update links across all pages at once.
+   Shared Site Configuration, Navigation, Footer & Theme Comparison Switcher
+   Edit SITE_CONFIG below to update links and defaults across all pages.
    ========================================================================== */
 
 const SITE_CONFIG = {
@@ -11,8 +11,8 @@ const SITE_CONFIG = {
   cvPath: "assets/docs/Sahibdeep_Singh_CV.pdf",
 
   // Theme Preview Settings
-  // Options: "carolina" | "swiss" | "botanical"
-  defaultTheme: "carolina",
+  // Options: "swiss" | "bauhaus" | "obsidian" | "midnight" | "plum"
+  defaultTheme: "swiss",
   enableThemePreview: true, // Set to false once you finalize your preferred theme
 
   navItems: [
@@ -24,12 +24,14 @@ const SITE_CONFIG = {
 };
 
 const THEMES = [
-  { id: "carolina", label: "A · Carolina", swatch: "#2E5E82" },
-  { id: "swiss", label: "B · Swiss", swatch: "#1D3557" },
-  { id: "botanical", label: "C · Botanical", swatch: "#2F5D50" }
+  { id: "swiss", label: "Swiss", bg: "#F8F9FA", accent: "#1D3557" },
+  { id: "bauhaus", label: "Bauhaus", bg: "#FFFFFF", accent: "#C42B23" },
+  { id: "obsidian", label: "Obsidian", bg: "#111214", accent: "#E0A346" },
+  { id: "midnight", label: "Midnight", bg: "#0B111B", accent: "#38BDF8" },
+  { id: "plum", label: "Plum", bg: "#FCFBFC", accent: "#7C2253" }
 ];
 
-const THEME_STORAGE_KEY = "ssahibdeep_theme_preview";
+const THEME_STORAGE_KEY = "ssahibdeep_theme_preview_v2";
 
 function getActiveTheme() {
   if (!SITE_CONFIG.enableThemePreview) {
@@ -76,7 +78,7 @@ function renderHeader() {
         <nav aria-label="Primary navigation">
           <ul class="nav-links" id="primary-nav">
             ${navLinksMarkup}
-            <li><a class="nav-cv" href="${SITE_CONFIG.cvPath}" target="_blank" rel="noopener">CV ↗</a></li>
+            <li class="nav-cv-item"><a class="nav-cv" href="${SITE_CONFIG.cvPath}" target="_blank" rel="noopener">CV ↗</a></li>
           </ul>
         </nav>
       </div>
@@ -127,7 +129,7 @@ function renderThemeSwitcher() {
   const buttonsMarkup = THEMES.map(
     (theme) => `
       <button type="button" class="theme-btn" data-theme-option="${theme.id}" aria-pressed="false">
-        <span class="theme-swatch" style="background:${theme.swatch};"></span>
+        <span class="theme-swatch" style="background:linear-gradient(135deg, ${theme.bg} 50%, ${theme.accent} 50%);"></span>
         <span>${theme.label}</span>
       </button>
     `

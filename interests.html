@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="carolina">
+<html lang="en" data-theme="swiss">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,14 +8,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700&family=Outfit:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
   <script>
     // Apply saved preview theme before first paint to prevent page-switch flicker
     (function () {
-      var saved = localStorage.getItem("ssahibdeep_theme_preview");
-      if (saved === "carolina" || saved === "swiss" || saved === "botanical") {
+      var saved = localStorage.getItem("ssahibdeep_theme_preview_v2");
+      var valid = ["swiss", "bauhaus", "obsidian", "midnight", "plum"];
+      if (valid.indexOf(saved) !== -1) {
         document.documentElement.setAttribute("data-theme", saved);
       }
     })();
@@ -38,80 +39,88 @@
       </section>
 
       <!-- Academic & Research Themes -->
-      <section class="section" aria-labelledby="academic-interests-heading">
-        <div class="section-header">
-          <h2 id="academic-interests-heading">Academic &amp; Mathematical</h2>
-          <span class="section-meta">Core Themes</span>
+      <section class="section section-split" aria-labelledby="academic-interests-heading">
+        <div class="section-rail">
+          <h2 id="academic-interests-heading">Academic</h2>
+          <span class="section-meta">Core Mathematical Themes</span>
         </div>
 
-        <div class="card-grid">
-          <article class="editorial-card">
-            <span class="card-kicker">01 · Analysis &amp; Dynamics</span>
-            <h3>Dynamical Systems</h3>
-            <p>
-              Stability, bifurcations, and qualitative long-time behavior of nonlinear
-              systems emerging from mechanics and applied science.
-            </p>
-          </article>
+        <div class="section-content">
+          <div class="card-grid">
+            <article class="editorial-card">
+              <span class="card-kicker">01 · Analysis &amp; Dynamics</span>
+              <h3>Dynamical Systems</h3>
+              <p>
+                Stability, bifurcations, and qualitative long-time behavior of nonlinear
+                systems emerging from mechanics and applied science.
+              </p>
+            </article>
 
-          <article class="editorial-card">
-            <span class="card-kicker">02 · Scientific Computing</span>
-            <h3>Numerical PDEs</h3>
-            <p>
-              Accurate, stable discretization and boundary-value methods for differential
-              equations that resist closed-form solutions.
-            </p>
-          </article>
+            <article class="editorial-card">
+              <span class="card-kicker">02 · Scientific Computing</span>
+              <h3>Numerical PDEs</h3>
+              <p>
+                Accurate, stable discretization and boundary-value methods for differential
+                equations that resist closed-form solutions.
+              </p>
+            </article>
 
-          <article class="editorial-card">
-            <span class="card-kicker">03 · Mechanics</span>
-            <h3>Physical Applied Mathematics</h3>
-            <p>
-              Deriving reduced asymptotic models—such as elastic sheets and continuum
-              structures—that illuminate real physical phenomena.
-            </p>
-          </article>
+            <article class="editorial-card">
+              <span class="card-kicker">03 · Mechanics</span>
+              <h3>Physical Applied Mathematics</h3>
+              <p>
+                Deriving reduced asymptotic models—such as elastic sheets and continuum
+                structures—that illuminate real physical phenomena.
+              </p>
+            </article>
 
-          <article class="editorial-card">
-            <span class="card-kicker">04 · Learning &amp; Optimization</span>
-            <h3>Machine Learning</h3>
-            <p>
-              Convex optimization, reinforcement learning, and mathematically grounded
-              deep learning architectures.
-            </p>
-          </article>
+            <article class="editorial-card">
+              <span class="card-kicker">04 · Learning &amp; Optimization</span>
+              <h3>Machine Learning</h3>
+              <p>
+                Convex optimization, reinforcement learning, and mathematically grounded
+                deep learning architectures.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- Community & Personal Interests -->
-      <section class="section" aria-labelledby="personal-interests-heading">
-        <div class="section-header">
-          <h2 id="personal-interests-heading">Community &amp; Beyond the Desk</h2>
-          <span class="section-meta">Personal</span>
+      <section class="section section-split" aria-labelledby="personal-interests-heading">
+        <div class="section-rail">
+          <h2 id="personal-interests-heading">Beyond the Desk</h2>
+          <span class="section-meta">Community &amp; Personal</span>
         </div>
 
-        <div class="entry-list">
-          <article class="entry">
-            <div class="entry-meta">Community</div>
-            <div class="entry-body">
-              <h3 class="entry-title">Volunteering &amp; Teaching</h3>
-              <p>
-                Volunteered with Wake Relief in Raleigh, NC, and enjoy making challenging
-                math feel intuitive through peer tutoring and undergraduate mentoring.
-              </p>
-            </div>
-          </article>
+        <div class="section-content">
+          <div class="entry-list">
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title">Volunteering &amp; Teaching</h3>
+                <span class="entry-meta">Community</span>
+              </div>
+              <div class="entry-body">
+                <p>
+                  Volunteered with Wake Relief in Raleigh, NC, and enjoy making challenging
+                  math feel intuitive through peer tutoring and undergraduate mentoring.
+                </p>
+              </div>
+            </article>
 
-          <article class="entry">
-            <div class="entry-meta">Reading &amp; Hobbies</div>
-            <div class="entry-body">
-              <h3 class="entry-title">[Personal Interests Placeholder]</h3>
-              <p>
-                [We can populate this space with your hobbies, favorite books, sports,
-                music, photography, or anything else that rounds out who you are.]
-              </p>
-            </div>
-          </article>
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title">[Personal Interests Placeholder]</h3>
+                <span class="entry-meta">Reading &amp; Hobbies</span>
+              </div>
+              <div class="entry-body">
+                <p>
+                  [We can populate this space with your hobbies, favorite books, sports,
+                  music, photography, or anything else that rounds out who you are.]
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
     </div>

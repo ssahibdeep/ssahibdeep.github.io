@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="carolina">
+<html lang="en" data-theme="swiss">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,14 +8,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700&family=Outfit:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
   <script>
     // Apply saved preview theme before first paint to prevent page-switch flicker
     (function () {
-      var saved = localStorage.getItem("ssahibdeep_theme_preview");
-      if (saved === "carolina" || saved === "swiss" || saved === "botanical") {
+      var saved = localStorage.getItem("ssahibdeep_theme_preview_v2");
+      var valid = ["swiss", "bauhaus", "obsidian", "midnight", "plum"];
+      if (valid.indexOf(saved) !== -1) {
         document.documentElement.setAttribute("data-theme", saved);
       }
     })();
@@ -44,99 +45,109 @@
       </section>
 
       <!-- Active Research -->
-      <section class="section" aria-labelledby="active-research-heading">
-        <div class="section-header">
-          <h2 id="active-research-heading">Current Research</h2>
+      <section class="section section-split" aria-labelledby="active-research-heading">
+        <div class="section-rail">
+          <h2 id="active-research-heading">Current</h2>
           <span class="section-meta">Honors Thesis</span>
         </div>
 
-        <div class="entry-list">
-          <article class="entry">
-            <div class="entry-meta">Aug 2026 — Present<br />UNC Chapel Hill</div>
-            <div class="entry-body">
-              <h3 class="entry-title">Deforming Elastic Sheet Models via Föppl–von Kármán Equations</h3>
-              <p class="entry-subtitle">Honors Thesis Researcher · Advised by Dr. Thomas Chandler</p>
-              <p>
-                Investigating large-deflection elastic sheet behavior using classical plate
-                theory and coupled nonlinear Föppl–von Kármán (FvK) formulations. Reduced
-                governing equations into fourth-order boundary value problems and implemented
-                numerical continuation and solvers in MATLAB using <code>bvp4c</code>.
-              </p>
+        <div class="section-content">
+          <div class="entry-list">
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title">Deforming Elastic Sheet Models via Föppl–von Kármán Equations</h3>
+                <span class="entry-meta">Aug 2026 — Present</span>
+              </div>
+              <p class="entry-subtitle">Honors Thesis Researcher · UNC Chapel Hill · Advised by Dr. Thomas Chandler</p>
+              <div class="entry-body">
+                <p>
+                  Investigating large-deflection elastic sheet behavior using classical plate
+                  theory and coupled nonlinear Föppl–von Kármán (FvK) formulations. Reduced
+                  governing equations into fourth-order boundary value problems and implemented
+                  numerical continuation and solvers in MATLAB using <code>bvp4c</code>.
+                </p>
 
-              <!-- Sample math block to preview typography & KaTeX rendering across themes -->
-              <div class="equation-block" aria-label="Sample Föppl-von Kármán equation preview">
-                $$D \nabla^4 w = q + [w, \Phi], \qquad \frac{1}{Eh} \nabla^4 \Phi = -\frac{1}{2} [w, w]$$
-                <div class="equation-caption">
-                  Layout preview: KaTeX display math styling (we will substitute your exact thesis formulation later).
+                <!-- Sample math block to preview typography & KaTeX rendering across themes -->
+                <div class="equation-block" aria-label="Sample Föppl-von Kármán equation preview">
+                  $$D \nabla^4 w = q + [w, \Phi], \qquad \frac{1}{Eh} \nabla^4 \Phi = -\frac{1}{2} [w, w]$$
+                  <div class="equation-caption">
+                    Layout preview: KaTeX display math styling (we will substitute your exact thesis formulation later).
+                  </div>
+                </div>
+
+                <div class="figure-grid">
+                  <figure class="figure-card">
+                    <div class="figure-placeholder">
+                      <span class="placeholder-label">Figure 01</span>
+                      <p class="placeholder-hint">Deformation profile or phase diagram<br /><code>assets/images/fvk-profile.png</code></p>
+                    </div>
+                    <figcaption>Placeholder for numerical solution plot or bifurcation curve.</figcaption>
+                  </figure>
+
+                  <figure class="figure-card">
+                    <div class="figure-placeholder">
+                      <span class="placeholder-label">Figure 02</span>
+                      <p class="placeholder-hint">Solver convergence / parameter sweep<br /><code>assets/images/fvk-convergence.png</code></p>
+                    </div>
+                    <figcaption>Placeholder for residual error or boundary-layer visualization.</figcaption>
+                  </figure>
+                </div>
+
+                <div class="tag-row">
+                  <span class="tag">Plate Theory</span>
+                  <span class="tag">Föppl–von Kármán</span>
+                  <span class="tag">MATLAB · bvp4c</span>
+                  <span class="tag">Boundary Value Problems</span>
+                </div>
+
+                <div class="entry-links">
+                  <a href="#">Thesis Abstract (Coming Soon)</a>
+                  <a href="#">Poster PDF (Coming Soon)</a>
+                  <a href="#" data-github-profile target="_blank" rel="noopener">Code Repository ↗</a>
                 </div>
               </div>
-
-              <div class="figure-grid">
-                <figure class="figure-card">
-                  <div class="figure-placeholder">
-                    <span class="placeholder-label">Figure 01</span>
-                    <p class="placeholder-hint">Deformation profile or phase diagram<br /><code>assets/images/fvk-profile.png</code></p>
-                  </div>
-                  <figcaption>Placeholder for numerical solution plot or bifurcation curve.</figcaption>
-                </figure>
-
-                <figure class="figure-card">
-                  <div class="figure-placeholder">
-                    <span class="placeholder-label">Figure 02</span>
-                    <p class="placeholder-hint">Solver convergence / parameter sweep<br /><code>assets/images/fvk-convergence.png</code></p>
-                  </div>
-                  <figcaption>Placeholder for residual error or boundary-layer visualization.</figcaption>
-                </figure>
-              </div>
-
-              <div class="tag-row">
-                <span class="tag">Plate Theory</span>
-                <span class="tag">Föppl–von Kármán</span>
-                <span class="tag">MATLAB · bvp4c</span>
-                <span class="tag">Boundary Value Problems</span>
-              </div>
-
-              <div class="entry-links">
-                <a href="#">Thesis Abstract (Coming Soon)</a>
-                <a href="#">Poster PDF (Coming Soon)</a>
-                <a href="#" data-github-profile target="_blank" rel="noopener">Code Repository</a>
-              </div>
-            </div>
-          </article>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- Reading Groups & Talks -->
-      <section class="section" aria-labelledby="seminars-heading">
-        <div class="section-header">
-          <h2 id="seminars-heading">Reading Groups &amp; Notes</h2>
-          <span class="section-meta">Seminars &amp; Expository Writing</span>
+      <section class="section section-split" aria-labelledby="seminars-heading">
+        <div class="section-rail">
+          <h2 id="seminars-heading">Seminars &amp; Notes</h2>
+          <span class="section-meta">Reading Groups &amp; Writing</span>
         </div>
 
-        <div class="entry-list">
-          <article class="entry">
-            <div class="entry-meta">May 2025 — Jul 2025</div>
-            <div class="entry-body">
-              <h3 class="entry-title">Machine Learning Reading Group</h3>
+        <div class="section-content">
+          <div class="entry-list">
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title">Machine Learning Reading Group</h3>
+                <span class="entry-meta">May 2025 — Jul 2025</span>
+              </div>
               <p class="entry-subtitle">North Carolina State University</p>
-              <p>
-                [Placeholder — summarize papers discussed, optimization/theory topics covered,
-                or link any LaTeX presentation slides and reading notes you want to share.]
-              </p>
-            </div>
-          </article>
+              <div class="entry-body">
+                <p>
+                  [Placeholder — summarize papers discussed, optimization/theory topics covered,
+                  or link any LaTeX presentation slides and reading notes you want to share.]
+                </p>
+              </div>
+            </article>
 
-          <article class="entry">
-            <div class="entry-meta">Future Slot</div>
-            <div class="entry-body">
-              <h3 class="entry-title">Expository Notes &amp; Preprints</h3>
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title">Expository Notes &amp; Preprints</h3>
+                <span class="entry-meta">Ongoing</span>
+              </div>
               <p class="entry-subtitle">LaTeX Write-ups · Work in Progress</p>
-              <p>
-                Dedicated space for future conference posters, symposium talks, and standalone
-                PDF notes on numerical analysis or dynamical systems.
-              </p>
-            </div>
-          </article>
+              <div class="entry-body">
+                <p>
+                  Dedicated space for future conference posters, symposium talks, and standalone
+                  PDF notes on numerical analysis or dynamical systems.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
     </div>
