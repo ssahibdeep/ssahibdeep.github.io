@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   name: "Sahibdeep Singh",
   githubUsername: "ssahibdeep",
   email: "sahib@unc.edu",
-  linkedinUrl: "https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE", // Replace when ready
+  linkedinUrl: "https://www.linkedin.com/in/sahibdeep-singh-7ba7912a5", // Replace when ready
   cvPath: "assets/docs/Sahibdeep_Singh_CV.pdf",
 
   // Theme Preview Settings
